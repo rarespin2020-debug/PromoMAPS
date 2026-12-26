@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self' https:; img-src 'self' data:; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https:" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>PromoMap Satu Mare — Vezi ce e la reducere lângă tine, acum</title>
+  <meta name="description" content="Toate promoțiile verificate sub 7 zile din Lidl, Kaufland, Carrefour, Penny, Profi, Auchan și Mega Image pe o singură hartă pentru Satu Mare." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f4f7f5;
+      --ink: #0f1f19;
+      --muted: #4b5d55;
+      --accent: #0f6b54;
+      --accent-soft: #e6f4ef;
+      --deal: #d9481f;
+      --border: #dce5e0;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 24px 20px 56px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 36px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .04em; color: var(--accent); font-size: 1.1rem; }
+    .lang-btn {
+      border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+      padding: 8px 14px; border-radius: 999px; font-weight: 600; cursor: pointer; min-height: 44px;
+    }
+    .pill {
+      display: inline-block; background: var(--accent-soft); color: var(--accent);
+      font-weight: 700; font-size: 0.85rem; padding: 6px 12px; border-radius: 999px; margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.75rem); line-height: 1.15; margin: 0 0 14px; }
+    .lead { font-size: 1.12rem; color: var(--muted); max-width: 660px; margin: 0 0 24px; }
+    .download-actions {
+      display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 28px;
+    }
+    .dl-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 52px; padding: 12px 22px; border-radius: 999px;
+      font-weight: 700; font-size: 0.98rem; text-decoration: none; cursor: pointer;
+    }
+    .dl-btn-ios { background: #1d1d1f; color: #ffffff; }
+    .dl-btn-ios:hover { background: #000000; }
+    .dl-btn-android { background: var(--accent); color: #ffffff; }
+    .dl-btn-android:hover { background: #0a5442; }
+    .dl-icon { width: 20px; height: 20px; flex-shrink: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 28px 0 36px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .waitlist {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 24px;
+    }
+    .waitlist h2 { margin: 0 0 6px; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+    @media (max-width: 640px) { .row { grid-template-columns: 1fr; } }
+    label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; }
+    input[type="email"], input[type="text"], select {
+      width: 100%; min-height: 48px; padding: 10px 14px; border-radius: 12px;
+      border: 1px solid var(--border); font-size: 1rem; background: #fff;
+    }
+    .check { display: flex; align-items: flex-start; gap: 10px; margin: 16px 0; font-size: 0.9rem; color: var(--muted); }
+    .check input { margin-top: 4px; width: 18px; height: 18px; }
+    .btn {
+      width: 100%; min-height: 52px; border: 0; border-radius: 14px;
+      background: var(--accent); color: #fff; font-weight: 700; font-size: 1rem; cursor: pointer;
+    }
+    .privacy { font-size: 0.85rem; color: var(--muted); margin-top: 12px; }
+    .status {
+      display: none; margin-top: 16px; padding: 14px; border-radius: 12px;
+      background: var(--accent-soft); color: var(--accent); font-weight: 600;
+    }
+    footer {
+      margin-top: 42px; padding-top: 20px; border-top: 1px solid var(--border);
+      font-size: 0.85rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 16px;
+    }
+    footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">PROMOMAP · SATU MARE</div>
+      <button id="langToggle" class="lang-btn" type="button">RO / EN</button>
+    </header>
+
+    <span class="pill" data-i18n="pill">Beta gratuit în Satu Mare · Lidl, Kaufland, Carrefour, Penny, Profi, Auchan, Mega Image</span>
+    <h1 data-i18n="headline">Vezi ce e la reducere lângă tine, acum.</h1>
+    <p class="lead" data-i18n="lead">Fără cataloage PDF de 40 de pagini și fără oferte expirate. Compari prețuri reale pe hartă, pe rază de la 500 m, și afli unde iese coșul cel mai ieftin.</p>
+
+    <div class="download-actions">
+      <a class="dl-btn dl-btn-ios" href="https://drive.google.com/uc?export=download&id=1KA3xGIanRW0xrYL-HlQvbEur_52s5O0f" target="_blank" rel="noopener">
+        <svg class="dl-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 1.64c0 1.14-.42 2.2-1.1 2.98-.72.82-1.88 1.45-3.02 1.36-.12-1.1.44-2.25 1.12-3.02.75-.84 1.98-1.45 3-1.32zm4.18 15.19c-.56 1.24-.83 1.8-1.56 2.9-.98 1.48-2.36 3.33-4.08 3.35-1.53.02-1.93-.99-4-.98-2.08.01-2.52 1-4.05.98-1.72-.02-3.03-1.69-4.01-3.17-2.75-4.18-3.04-9.09-1.34-11.7 1.2-1.86 3.1-2.95 4.88-2.95 1.82 0 2.96 1 4.46 1 1.46 0 2.35-1 4.44-1 1.59 0 3.27.86 4.47 2.35-3.93 2.15-3.29 7.75.79 9.22z"/></svg>
+        <span data-i18n="dlIos">Descarcă pentru iPhone (iOS)</span>
+      </a>
+      <a class="dl-btn dl-btn-android" href="https://drive.google.com/uc?export=download&id=1Oqr1P0S4UBL3dinkKlyptsyOwfHNUvtf" target="_blank" rel="noopener">
+        <svg class="dl-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67c-.19-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85L6.4 9.48C3.3 11.25 1.28 14.44 1 18h22c-.28-3.56-2.3-6.75-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
+        <span data-i18n="dlAndroid">Descarcă pentru Android</span>
+      </a>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3 data-i18n="b1Title">1. Harta magazinelor de lângă tine</h3>
+        <p data-i18n="b1Body">Setezi raza exactă (500 m – 50 km) și vezi imediat toate promoțiile active pe magazine reale din Satu Mare.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="b2Title">2. Verificare sub 7 zile</h3>
+        <p data-i18n="b2Body">Ofertele expirate sau fără dovadă de preț vechi sunt eliminate automat, cu sursa oficială afișată pe fiecare produs.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="b3Title">3. Coș Inteligent în 1 sau 2 magazine</h3>
+        <p data-i18n="b3Body">Adaugi lapte, unt, cafea, ouă sau carnea preferată și vezi cât economisești în 1 oprire vs 2 opriri apropiate.</p>
+      </div>
+    </div>
+
+    <section class="waitlist" aria-labelledby="wlHeading">
+      <h2 id="wlHeading" data-i18n="formTitle">Intră pe lista de acces timpuriu (primii 200 din Satu Mare)</h2>
+      <p style="margin:0;color:var(--muted)" data-i18n="formSub">Primești un singur email când deschidem beta pe Android și iOS.</p>
+      <form id="waitlistForm">
+        <div class="row">
+          <div>
+            <label for="email" data-i18n="emailLabel">Email *</label>
+            <input id="email" name="email" type="email" required placeholder="nume@exemplu.ro" />
+          </div>
+          <div>
+            <label for="chain" data-i18n="chainLabel">Magazinul tău principal</label>
+            <select id="chain" name="chain">
+              <option value="Lidl">Lidl</option>
+              <option value="Kaufland">Kaufland</option>
+              <option value="Carrefour">Carrefour</option>
+              <option value="Penny">Penny</option>
+              <option value="Profi">Profi</option>
+              <option value="Auchan">Auchan</option>
+              <option value="Mega Image">Mega Image</option>
+            </select>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="area" data-i18n="areaLabel">Cartier / Zonă</label>
+            <input id="area" name="area" type="text" placeholder="Ex: Micro 14, Centru, Careiului, Solidarității" />
+          </div>
+          <div>
+            <label for="platform" data-i18n="platformLabel">Telefon</label>
+            <select id="platform" name="platform">
+              <option value="android">Android</option>
+              <option value="ios">iPhone (iOS)</option>
+            </select>
+          </div>
+        </div>
+        <label class="check">
+          <input id="consent" type="checkbox" required />
+          <span data-i18n="consentText">Sunt de acord să primesc un singur anunț la lansarea beta PromoMap în Satu Mare. Fără spam; mă pot șterge oricând printr-un link.</span>
+        </label>
+        <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true">
+          <label for="website_url">Leave blank</label>
+          <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off" />
+        </div>
+        <button class="btn" type="submit" data-i18n="submitBtn">Rezervă locul în beta gratuită</button>
+        <p class="privacy" data-i18n="privacyLine">Confidențialitate: nu colectăm istoric GPS și nu vindem adresa ta de email. Datele listei de așteptare sunt folosite exclusiv pentru invitația beta ([LEGAL ENTITY NAME] · [EMAIL]).</p>
+        <div id="statusBox" class="status" role="status"></div>
+      </form>
+    </section>
+
+    <footer>
+      <span>© 2026 [LEGAL ENTITY NAME SRL / PFA] · CUI [FILL IN] · Satu Mare, România</span>
+      <a href="#privacy-note" onclick="alert('Configure /docs/launch/02_business_legal_pack.md URLs before publishing.')">Privacy &amp; Terms (Draft)</a>
+      <a href="mailto:support@[DOMAIN].ro">Retailer Takedown / Support (&lt;24h)</a>
+      <a href="https://anpc.ro/" rel="noopener noreferrer" target="_blank">ANPC</a>
+    </footer>
+  </div>
+
+  <script>
+    const copy = {
+      ro: {
+        pill: "Beta gratuit în Satu Mare · Lidl, Kaufland, Carrefour, Penny, Profi, Auchan, Mega Image",
+        headline: "Vezi ce e la reducere lângă tine, acum.",
+        lead: "Fără cataloage PDF de 40 de pagini și fără oferte expirate. Compari prețuri reale pe hartă, pe rază de la 500 m, și afli unde iese coșul cel mai ieftin.",
+        dlIos: "Descarcă pentru iPhone (iOS)",
+        dlAndroid: "Descarcă pentru Android",
+        b1Title: "1. Harta magazinelor de lângă tine",
+        b1Body: "Setezi raza exactă (500 m – 50 km) și vezi imediat toate promoțiile active pe magazine reale din Satu Mare.",
+        b2Title: "2. Verificare sub 7 zile",
+        b2Body: "Ofertele expirate sau fără dovadă de preț vechi sunt eliminate automat, cu sursa oficială afișată pe fiecare produs.",
+        b3Title: "3. Coș Inteligent în 1 sau 2 magazine",
+        b3Body: "Adaugi lapte, unt, cafea, ouă sau carnea preferată și vezi cât economisești în 1 oprire vs 2 opriri apropiate.",
+        formTitle: "Intră pe lista de acces timpuriu (primii 200 din Satu Mare)",
+        formSub: "Primești un singur email când deschidem beta pe Android și iOS.",
+        emailLabel: "Email *",
+        chainLabel: "Magazinul tău principal",
+        areaLabel: "Cartier / Zonă",
+        platformLabel: "Telefon",
+        consentText: "Sunt de acord să primesc un singur anunț la lansarea beta PromoMap în Satu Mare. Fără spam; mă pot șterge oricând printr-un link.",
+        submitBtn: "Rezervă locul în beta gratuită",
+        privacyLine: "Confidențialitate: nu colectăm istoric GPS și nu vindem adresa ta de email. Datele listei de așteptare sunt folosite exclusiv pentru invitația beta ([LEGAL ENTITY NAME] · [EMAIL])."
+      },
+      en: {
+        pill: "Free Satu Mare beta · Lidl, Kaufland, Carrefour, Penny, Profi, Auchan, Mega Image",
+        headline: "See what is on sale near you, right now.",
+        lead: "Skip 40-page PDF flyers and expired offers. Compare verified promotions on a local map down to 500 m and find the cheapest basket across nearby stores.",
+        dlIos: "Download for iPhone (iOS)",
+        dlAndroid: "Download for Android",
+        b1Title: "1. Map-first local range",
+        b1Body: "Pick your exact radius (500 m – 50 km) and see verified deals on real Satu Mare store locations.",
+        b2Title: "2. Auto-actualised under 7 days",
+        b2Body: "Expired or mismatched deals are filtered out automatically, with source links and verification timestamps.",
+        b3Title: "3. Smart 1-stop vs 2-store Basket",
+        b3Body: "Add milk, butter, coffee, eggs or chicken and compare your total cost in 1 trip vs 2 nearby stops.",
+        formTitle: "Join the Satu Mare early-access waitlist (first 200 shoppers)",
+        formSub: "You will get one email when Android & iOS beta opens.",
+        emailLabel: "Email *",
+        chainLabel: "Primary store",
+        areaLabel: "Neighborhood",
+        platformLabel: "Phone",
+        consentText: "I agree to receive one launch notice for PromoMap Satu Mare beta. No spam; unsubscribe anytime.",
+        submitBtn: "Reserve my free beta spot",
+        privacyLine: "Privacy: we do not store GPS history or sell your email. Waitlist details are used only for your beta invite ([LEGAL ENTITY NAME] · [EMAIL])."
+      }
+    };
+
+    let lang = "ro";
+    const WAITLIST_ENDPOINT = ""; // Set to your Supabase Edge Function or Formspree endpoint before deploying.
+
+    document.getElementById("langToggle").addEventListener("click", () => {
+      lang = lang === "ro" ? "en" : "ro";
+      document.documentElement.lang = lang;
+      for (const el of document.querySelectorAll("[data-i18n]")) {
+        const key = el.getAttribute("data-i18n");
+        if (copy[lang][key]) el.textContent = copy[lang][key];
+      }
+    });
+
+    document.getElementById("waitlistForm").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (document.getElementById("website_url").value.trim() !== "") {
+        return;
+      }
+      const params = new URLSearchParams(window.location.search);
+      const payload = {
+        email: document.getElementById("email").value.trim(),
+        chain: document.getElementById("chain").value,
+        area: document.getElementById("area").value.trim(),
+        platform: document.getElementById("platform").value,
+        ref: params.get("ref") || "direct",
+        submitted_at: new Date().toISOString()
+      };
+      if (WAITLIST_ENDPOINT) {
+        try {
+          await fetch(WAITLIST_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+        } catch (_) {}
+      } else {
+        const stored = JSON.parse(localStorage.getItem("promomap_waitlist_preview") || "[]");
+        stored.push(payload);
+        localStorage.setItem("promomap_waitlist_preview", JSON.stringify(stored));
+      }
+      const box = document.getElementById("statusBox");
+      box.style.display = "block";
+      box.textContent = lang === "ro"
+        ? `Loc rezervat pentru ${payload.email} (${payload.chain}). Invită 1 prieten din Satu Mare cu ?ref=${encodeURIComponent(payload.chain.toLowerCase())}!`
+        : `Spot reserved for ${payload.email} (${payload.chain}). Share with a friend in Satu Mare using ?ref=${encodeURIComponent(payload.chain.toLowerCase())}!`;
+      event.target.reset();
+    });
+  </script>
+</body>
+</html>

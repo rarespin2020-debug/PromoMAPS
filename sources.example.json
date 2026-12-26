@@ -1,0 +1,72 @@
+{
+  "area_name": "central London launch area",
+  "bbox": {"south": 51.49, "west": -0.15, "north": 51.53, "east": -0.08},
+  "user_agent_contact": "https://example.org/promomap-contact",
+  "allowed_currencies": ["GBP", "EUR"],
+  "max_eur_per_run": 2.0,
+  "state_file": "promo_ingest_state.json",
+  "chains": [
+    {
+      "slug": "example-market",
+      "name": "Example Market",
+      "chain_id": "00000000-0000-0000-0000-000000000001",
+      "brand": "Example Market",
+      "currency": "GBP",
+      "category": "groceries",
+      "scope": "store",
+      "enabled": true,
+      "flyer_weekday": "monday",
+      "permission": {
+        "basis": "public-data-with-attribution",
+        "reviewed_on": "2026-10-01",
+        "contact_asked": true,
+        "contact_log": "2026-09-25: Contacted Example Market partnerships team; public offer pages and OSM locations approved with attribution.",
+        "robots_txt": {
+          "https://overpass-api.de/api/interpreter": "allowed",
+          "https://example.org/products": "allowed",
+          "https://example.org/offers": "allowed",
+          "https://example.org/flyers": "allowed"
+        },
+        "terms_notes": "Public store locator and weekly promotions; no login, paywall, or scraping ban; link back and show last-verified timestamp.",
+        "flyer_weekday": "monday"
+      },
+      "sources": [
+        {
+          "kind": "osm",
+          "key": "example-market-osm",
+          "url": "https://overpass-api.de/api/interpreter",
+          "options": {"brand_wikidata": "Q123456"}
+        },
+        {
+          "kind": "jsonld",
+          "key": "example-market-jsonld",
+          "url": "https://example.org/products"
+        },
+        {
+          "kind": "embedded_json",
+          "key": "example-market-next",
+          "url": "https://example.org/offers",
+          "options": {
+            "mapping": {
+              "items_path": "props.pageProps.deals",
+              "name_path": "title",
+              "price_path": "salePrice",
+              "regular_price_path": "wasPrice",
+              "price_divisor": 100,
+              "latitude_path": "store.lat",
+              "longitude_path": "store.lon",
+              "valid_from_path": "start",
+              "valid_to_path": "end"
+            }
+          }
+        },
+        {
+          "kind": "flyer",
+          "key": "example-market-flyer",
+          "url": "https://example.org/flyers",
+          "options": {"max_pdfs": 5}
+        }
+      ]
+    }
+  ]
+}

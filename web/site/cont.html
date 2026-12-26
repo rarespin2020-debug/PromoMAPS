@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ro" data-text-size="large">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contul tău — PromoMAPS</title>
+  <link rel="canonical" href="https://promomaps.web.app/cont.html">
+  <meta name="description" content="Conectează-te sau creează un cont verificat PromoMAPS. Același cont funcționează pe site și în aplicația Android/iOS.">
+  <link rel="icon" type="image/png" href="/assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="/assets/promomap-logo-192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@700&family=Instrument+Sans:wght@400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="/theme-init.js?v=1"></script>
+  <link rel="stylesheet" href="/styles.css?v=26">
+  <script defer src="/site.js?v=18"></script>
+  <script defer src="/auth.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Mergi direct la cont</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="PromoMAPS — Acasă">
+        <img class="brand-mark" src="/assets/promomap-logo-192.webp" alt="" width="36" height="36">
+        <span>PromoMAPS</span>
+      </a>
+      <nav class="nav-links" aria-label="Meniu principal">
+        <a href="/">Acasă</a>
+        <a href="/cont.html" aria-current="page">Cont</a>
+        <a href="/privacy.html">Confidențialitate</a>
+        <a href="/support.html">Ajutor</a>
+      </nav>
+      <div class="header-controls">
+        <div class="text-size-group" role="group" aria-label="Mărimea scrisului">
+        <span class="text-size-label">Scris:</span>
+        <button type="button" class="text-size-btn" data-set-text-size="normal" aria-pressed="false">A</button>
+        <button type="button" class="text-size-btn" data-set-text-size="large" aria-pressed="true">A+</button>
+        <button type="button" class="text-size-btn" data-set-text-size="xlarge" aria-pressed="false">A++</button>
+      </div>
+        <button type="button" class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Comută modul luminos / întunecat" title="Mod luminos / întunecat">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container-narrow">
+        <a class="back-link" href="/">← Înapoi la pagina principală</a>
+        <h1>Contul tău PromoMAPS</h1>
+        <p class="lead" style="margin-bottom:0;">
+          Același cont verificat prin e-mail funcționează online și în aplicația descărcată pe Android sau iPhone.
+        </p>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <div class="container-narrow">
+        <div id="auth-alert" class="auth-alert" role="status" aria-live="polite" hidden></div>
+
+        <!-- Signed-out view -->
+        <div id="auth-signed-out" class="doc-card auth-card">
+          <div class="auth-tabs" role="tablist" aria-label="Mod autentificare">
+            <button type="button" id="tab-signin" class="auth-tab active" role="tab" aria-selected="true">Conectare</button>
+            <button type="button" id="tab-signup" class="auth-tab" role="tab" aria-selected="false">Creează cont nou</button>
+          </div>
+
+          <!-- Sign-in form -->
+          <form id="signin-form" class="auth-form" novalidate>
+            <div class="auth-field">
+              <label for="signin-email">Adresă de e-mail</label>
+              <input id="signin-email" type="email" autocomplete="email" required placeholder="nume@exemplu.ro">
+            </div>
+            <div class="auth-field">
+              <label for="signin-password">Parolă</label>
+              <div class="auth-password-wrap">
+                <input id="signin-password" type="password" autocomplete="current-password" required placeholder="Introdu parola contului">
+                <button type="button" class="auth-toggle-pw" data-toggle-pw="signin-password" aria-label="Arată sau ascunde parola">Arată</button>
+              </div>
+            </div>
+            <div class="auth-actions">
+              <button type="submit" id="signin-submit" class="btn btn-primary">Conectare în cont</button>
+              <button type="button" id="forgot-password-btn" class="btn btn-secondary btn-sm">Ai uitat parola?</button>
+            </div>
+            <div id="resend-verify-box" class="auth-notice" hidden>
+              <p style="margin:0 0 10px;">Adresa de e-mail nu a fost confirmată încă. Verifică Inbox / Spam și apasă linkul de confirmare.</p>
+              <button type="button" id="resend-verify-btn" class="btn btn-secondary btn-sm">Retrimite e-mailul de verificare</button>
+            </div>
+          </form>
+
+          <!-- Sign-up form -->
+          <form id="signup-form" class="auth-form" novalidate hidden>
+            <p class="auth-hint">
+              Pentru a preveni conturile false, crearea unui cont necesită o adresă de e-mail reală (fără adrese temporare), parolă puternică, verificare umană și confirmare prin e-mail.
+            </p>
+            <div class="auth-field">
+              <label for="signup-name">Nume complet</label>
+              <input id="signup-name" type="text" autocomplete="name" required minlength="2" maxlength="80" placeholder="ex. Andrei Popescu">
+            </div>
+            <div class="auth-field">
+              <label for="signup-email">Adresă de e-mail reală</label>
+              <input id="signup-email" type="email" autocomplete="email" required placeholder="nume@gmail.com">
+            </div>
+            <div class="auth-field">
+              <label for="signup-password">Parolă puternică (minim 10 caractere)</label>
+              <div class="auth-password-wrap">
+                <input id="signup-password" type="password" autocomplete="new-password" required minlength="10" placeholder="Minim 10 caractere">
+                <button type="button" class="auth-toggle-pw" data-toggle-pw="signup-password" aria-label="Arată sau ascunde parola">Arată</button>
+              </div>
+              <ul class="pw-rules" id="pw-rules" aria-live="polite">
+                <li data-rule="len">Minim 10 caractere</li>
+                <li data-rule="upper">O literă mare (A–Z)</li>
+                <li data-rule="lower">O literă mică (a–z)</li>
+                <li data-rule="digit">O cifră (0–9)</li>
+                <li data-rule="special">Un caracter special (!@#$%...)</li>
+              </ul>
+            </div>
+            <div class="auth-field">
+              <label for="signup-confirm">Confirmă parola</label>
+              <input id="signup-confirm" type="password" autocomplete="new-password" required placeholder="Reintrodu parola">
+            </div>
+
+            <div class="auth-challenge-box">
+              <div class="auth-challenge-header">
+                <label for="signup-challenge" id="challenge-label">Verificare umană: ...</label>
+                <button type="button" id="challenge-refresh" class="btn btn-secondary btn-sm">Altă întrebare</button>
+              </div>
+              <input id="signup-challenge" type="text" inputmode="numeric" autocomplete="off" required placeholder="Scrie rezultatul (număr)">
+            </div>
+
+            <label class="auth-checkbox">
+              <input type="checkbox" id="signup-terms" required>
+              <span>Confirm că am cel puțin 16 ani, sunt de acord cu <a href="/terms.html">Termenii</a> și <a href="/privacy.html">Politica de confidențialitate</a> și confirm că acesta este un cont personal real.</span>
+            </label>
+
+            <div class="auth-actions">
+              <button type="submit" id="signup-submit" class="btn btn-primary">Creează cont și trimite e-mail de verificare</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Signed-in dashboard -->
+        <div id="auth-signed-in" class="doc-card auth-card" hidden>
+          <span class="badge-ok">Cont verificat · Online</span>
+          <h2 id="profile-name" style="margin-top:8px;">Utilizator PromoMAPS</h2>
+          <p id="profile-email" style="color:var(--ink-secondary);margin-top:0;"></p>
+          <p style="color:var(--ink-secondary);">
+            Poți folosi exact aceeași adresă de e-mail și parolă pentru a te conecta în aplicația PromoMAPS pe telefon.
+          </p>
+
+          <form id="profile-form" class="auth-form" style="margin:18px 0;">
+            <div class="auth-field">
+              <label for="profile-display-name">Nume afișat</label>
+              <div class="auth-inline-row">
+                <input id="profile-display-name" type="text" minlength="2" maxlength="80" required>
+                <button type="submit" id="profile-save-btn" class="btn btn-secondary btn-sm">Salvează numele</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="auth-download-strip">
+            <h3 style="margin:0 0 10px;">Descarcă aplicația și conectează-te</h3>
+            <div class="hero-actions" style="justify-content:flex-start;margin-bottom:0;">
+              <a class="btn btn-apple btn-sm" href="https://drive.google.com/uc?export=download&id=1KA3xGIanRW0xrYL-HlQvbEur_52s5O0f" target="_blank" rel="noopener noreferrer">
+                <span>Descarcă iPhone (.ipa)</span>
+              </a>
+              <a class="btn btn-primary btn-sm" href="https://drive.google.com/uc?export=download&id=1Oqr1P0S4UBL3dinkKlyptsyOwfHNUvtf" target="_blank" rel="noopener noreferrer">
+                <span>Descarcă Android (.apk)</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="auth-actions" style="margin-top:22px;">
+            <button type="button" id="signout-btn" class="btn btn-secondary">Deconectare</button>
+            <button type="button" id="delete-account-btn" class="btn btn-danger-outline">Șterge contul definitiv</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><strong style="color:var(--ink);">PromoMAPS</strong> · Autentificare securizată</div>
+        <nav class="footer-links">
+          <a href="/">Acasă</a>
+          <a href="/privacy.html">Confidențialitate</a>
+          <a href="/terms.html">Termeni</a>
+          <a href="/delete-data.html">Șterge datele</a>
+          <a href="/support.html">Ajutor</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

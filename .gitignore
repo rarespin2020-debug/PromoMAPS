@@ -1,0 +1,51 @@
+# Signing keys, keystores, and credentials — NEVER commit
+mobile/android/key.properties
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+*.pem
+*.key
+
+# Environment & local secrets
+.env
+.env.*
+.claude/
+supabase/.temp/
+supabase/.branches/
+
+# Build outputs, debug symbols & release archives
+mobile/build/
+mobile/.dart_tool/
+dist/
+*.apk
+*.aab
+*.ipa
+*.dSYM/
+
+# IDE, OS & tooling caches
+.DS_Store
+.firebase/
+.idea/
+*.iml
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+
+# Automated catalog runtime data & logs
+logs/
+scripts/auto_catalog/data/
+firebase-debug.log
+*.bak
+*.sql.gz
+
+# Local social media renders, videos & unrelated personal docs
+*.mp4
+*.mov
+PromoMap-*.jpg
+PromoMAPS-*.png
+PromoRO-*
+reel_factory/out/
+Transcriere_*.docx
+.hallmark/

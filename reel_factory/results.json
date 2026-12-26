@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "winning_archetypes": {
+    "pain_point": 1,
+    "shock_number": 1,
+    "direct_question": 1,
+    "local_curiosity": 1,
+    "myth_bust": 1
+  },
+  "runs": [
+    {
+      "run_id": "2026-12-26-day1",
+      "posted_at": "2026-12-26T13:35:00+02:00",
+      "read_due": "2026-12-28",
+      "variants": {
+        "A": {
+          "platform": "facebook",
+          "account": "PromoRo (id=61596891273285)",
+          "archetype": "pain_point",
+          "headline": "Tot mai răsfoiești 5 pliante înainte de cumpărături?",
+          "url": "https://www.facebook.com/reel/2259110635015611",
+          "views": null,
+          "skip_rate_3s": null,
+          "comments": null
+        },
+        "B": {
+          "platform": "instagram",
+          "account": "@promomaps_real",
+          "archetype": "shock_number",
+          "headline": "-51% azi la supermarket. Uite unde!",
+          "url": "https://www.instagram.com/promomaps_real/reel/DhaQcZUP373/",
+          "trial_reel": false,
+          "views": null,
+          "skip_rate_3s": null,
+          "comments": null
+        }
+      },
+      "winner_hook": null,
+      "notes": "First PromoMAPS ReelFactory live A/B test (Hook A on FB, Hook B on IG)."
+    }
+  ]
+}

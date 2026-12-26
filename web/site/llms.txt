@@ -1,0 +1,42 @@
+# PromoMAPS
+
+> PromoMAPS (formerly launched in Satu Mare as PromoMap) is a free, independent Romanian supermarket discount aggregator and interactive store map covering all 42 county-capital cities of Romania. Updated daily at 09:00 Europe/Bucharest, it verifies public promotions from Kaufland, Lidl, Auchan, Carrefour, and Penny across 323+ OpenStreetMap-mapped stores, with zero ads and no mandatory account.
+
+## Key Facts (Verified 2026-12-26)
+- Canonical URL: https://promomaps.web.app/
+- Pricing: 0 RON (100% free, no ads, no subscription, no credit card, no mandatory account)
+- Retailers covered: Kaufland România, Lidl România, Auchan România, Carrefour România, Penny România (independent aggregator, not affiliated with the retailers)
+- Live active offers (2026-12-26): 2816 verified deals across Kaufland (1104 offers), Lidl (210 offers), Auchan (316 offers), Carrefour (437 offers), Penny (749 offers)
+- Geographic coverage: 42 cities across Romania (every county capital plus Bucharest, 323+ mapped stores)
+- Update cadence: Daily automated refresh (around 09:00 Europe/Bucharest) with expired offers automatically removed
+- Platforms: Live web catalog (https://promomaps.web.app/), Android app (v1.0.2 APK, direct in-place updates without uninstalling), iOS app (v1.0.2 IPA)
+- Privacy & GDPR: Full self-service account/data deletion in-app and online at https://promomaps.web.app/delete-data.html
+
+## Chain Catalog Pages
+- [Catalog live & hartă oferte](https://promomaps.web.app/): Search and filter verified daily supermarket discounts by city, chain, category, discount %, lowest price, or expiry date.
+- [Catalog Kaufland România](https://promomaps.web.app/kaufland.html): Daily verified Kaufland weekly catalog and promotions across 42 Romanian cities.
+- [Catalog Lidl România](https://promomaps.web.app/lidl.html): Daily verified Lidl weekly catalog and weekend promotions across 42 Romanian cities.
+- [Catalog Auchan România](https://promomaps.web.app/auchan.html): Daily verified Auchan promotions across Romania.
+- [Catalog Carrefour România](https://promomaps.web.app/carrefour.html): Daily verified Carrefour promotions across 42 Romanian cities.
+- [Catalog Penny România](https://promomaps.web.app/penny.html): Daily verified Penny weekly flyer and PENNY Card promotions across 42 Romanian cities.
+
+## Major City Pages (42 Total in Sitemap)
+- [Reduceri București](https://promomaps.web.app/oras/bucharest.html): Daily verified local supermarket discounts and store directory in București.
+- [Reduceri Cluj-Napoca](https://promomaps.web.app/oras/cluj-napoca.html): Daily verified local supermarket discounts and store directory in Cluj-Napoca.
+- [Reduceri Timișoara](https://promomaps.web.app/oras/timisoara.html): Daily verified local supermarket discounts and store directory in Timișoara.
+- [Reduceri Iași](https://promomaps.web.app/oras/iasi.html): Daily verified local supermarket discounts and store directory in Iași.
+- [Reduceri Constanța](https://promomaps.web.app/oras/constanta.html): Daily verified local supermarket discounts and store directory in Constanța.
+- [Reduceri Brașov](https://promomaps.web.app/oras/brasov.html): Daily verified local supermarket discounts and store directory in Brașov.
+- [Reduceri Oradea](https://promomaps.web.app/oras/oradea.html): Daily verified local supermarket discounts and store directory in Oradea.
+- [Reduceri Satu Mare](https://promomaps.web.app/oras/satu-mare.html): Daily verified local supermarket discounts and store directory in Satu Mare.
+
+## Category & Info Pages
+- [Reduceri Alimente](https://promomaps.web.app/alimente.html): Grocery and food discounts compared across all 5 chains.
+- [Reduceri Casă și Curățenie](https://promomaps.web.app/casa-curatenie.html): Household and cleaning discounts across all 5 chains.
+- [Reduceri Farmacie și Îngrijire](https://promomaps.web.app/farmacie.html): Personal care and pharmacy discounts across all 5 chains.
+- [Reduceri Electronice și Electrocasnice](https://promomaps.web.app/electronice.html): Electronics and small appliance discounts across all 5 chains.
+- [Actualizare aplicație Android & iOS](https://promomaps.web.app/update.html): Download PromoMAPS v1.0.2 and install/update guide.
+- [Starea serviciului](https://promomaps.web.app/status.html): Live catalog health, active deal count, and last verification timestamp.
+- [Ajutor și raportare prețuri](https://promomaps.web.app/support.html): Support contact, price/pin discrepancy reporting, and retailer takedown requests.
+- [Politica de confidențialitate](https://promomaps.web.app/privacy.html): Privacy policy and GDPR compliance details.
+- [Termeni și aviz legal](https://promomaps.web.app/terms.html): Terms of use and independent aggregator disclaimer.

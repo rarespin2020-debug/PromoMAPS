@@ -1,0 +1,22 @@
+{
+  "launch_area": {
+    "city": "Satu Mare",
+    "country": "Romania",
+    "latitude": 47.785258,
+    "longitude": 22.872799
+  },
+  "max_search_radius_km": 50,
+  "min_app_version": "1.0.0",
+  "feature_flags": {
+    "smart_basket": true,
+    "merchant_portal": true,
+    "watchlist_alerts": true
+  },
+  "chains": [
+    "Kaufland",
+    "Lidl",
+    "Auchan",
+    "Carrefour",
+    "Penny"
+  ]
+}

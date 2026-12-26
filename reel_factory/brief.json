@@ -1,0 +1,31 @@
+{
+  "brand_name": "PromoMAPS",
+  "what_you_sell": "Aplicație mobilă și hartă interactivă 100% gratuită, fără reclame, care adună zilnic reducerile reale din Kaufland, Lidl, Auchan, Carrefour și Penny în toate cele 42 de orașe reședință din România (323+ magazine).",
+  "who_you_sell_to": "Oameni din România care fac cumpărături săptămânale la supermarket și vor să plătească mai puțin pe același coș fără să răsfoiască 5 pliante diferite.",
+  "primary_offer_cta": "Descarcă gratuit PromoMAPS",
+  "cta_url": "https://promomaps.web.app/#descarca",
+  "tone": "Natural, energic, prietenos, română autentică de zi cu zi (zero limbaj corporatist sau AI-slop).",
+  "forbidden_topics": [
+    "preț pe kg",
+    "prețul pe kilogram",
+    "lei/kg",
+    "imagini din pliante sau poze de la retaileri"
+  ],
+  "palette": {
+    "paper": "#F9FCFF",
+    "surface": "#FFFFFF",
+    "ink": "#111E27",
+    "muted": "#5B7487",
+    "accent": "#0E71AD",
+    "accent_deep": "#0A5B8D",
+    "deal": "#B8390E",
+    "ok": "#146C43"
+  },
+  "hook_archetypes": [
+    "pain_point",
+    "shock_number",
+    "direct_question",
+    "local_curiosity",
+    "myth_bust"
+  ]
+}

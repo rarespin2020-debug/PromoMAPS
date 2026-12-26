@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Promotion review</title>
+    <link rel="stylesheet" href="/admin.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">CATALOG OPERATIONS</p>
+        <h1>Promotion review</h1>
+        <div id="freshness-bar" class="muted"></div>
+      </div>
+      <button id="refresh" class="button button-quiet" type="button">Refresh queue</button>
+    </header>
+    <main class="layout">
+      <aside class="queue-panel" aria-label="Review queue">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">INBOX</p>
+            <h2>Needs review <span id="queue-count" class="count">0</span></h2>
+          </div>
+        </div>
+        <p id="queue-empty" class="muted empty-state">Loading review queue…</p>
+        <ul id="queue-list" class="queue-list"></ul>
+      </aside>
+      <section id="detail-panel" class="detail-panel" aria-live="polite">
+        <div id="welcome" class="welcome">
+          <span class="welcome-icon" aria-hidden="true">✦</span>
+          <h2>Review a promotion</h2>
+          <p>Choose an item from the queue to compare its flyer source, extracted fields, and user reports.</p>
+        </div>
+        <div id="detail-content" hidden>
+          <div class="detail-heading">
+            <div>
+              <p class="eyebrow">PROMOTION CANDIDATE</p>
+              <h2 id="detail-title"></h2>
+              <div id="detail-meta" class="detail-meta"></div>
+            </div>
+            <span id="confidence-badge" class="confidence"></span>
+          </div>
+          <div id="validation" class="validation" hidden></div>
+          <div class="review-grid">
+            <section class="source-column" aria-label="Flyer source">
+              <div class="subheading">
+                <h3>Flyer source</h3>
+                <a id="open-source" target="_blank" rel="noopener noreferrer">Open PDF</a>
+              </div>
+              <div class="source-frame">
+                <img id="source-image" alt="Source page from the promotion flyer" hidden>
+                <iframe id="source-pdf" title="Flyer PDF page preview" hidden></iframe>
+                <div id="source-placeholder" class="source-placeholder" hidden>Flyer preview unavailable</div>
+              </div>
+              <p class="source-note">The PDF preview opens at the source page when page metadata is available.</p>
+            </section>
+            <section class="fields-column" aria-label="Extracted promotion fields">
+              <div class="subheading">
+                <h3>Extracted fields</h3>
+                <span class="muted">Edit before approval</span>
+              </div>
+              <form id="promotion-form">
+                <div id="field-grid" class="field-grid"></div>
+                <div class="form-actions">
+                  <button id="save" class="button button-secondary" type="submit">Save edits</button>
+                  <span id="save-state" class="muted" role="status"></span>
+                </div>
+              </form>
+            </section>
+          </div>
+          <section class="reports-section">
+            <div class="subheading">
+              <div>
+                <p class="eyebrow">COMMUNITY SIGNAL</p>
+                <h3>User reports <span id="report-count" class="count">0</span></h3>
+              </div>
+            </div>
+            <p id="reports-empty" class="muted">No user reports for this promotion.</p>
+            <ul id="reports-list" class="reports-list"></ul>
+          </section>
+          <footer class="decision-bar">
+            <p>Changes are saved to the review queue before a decision.</p>
+            <div class="decision-actions">
+              <button id="reject" class="button button-danger" type="button">Reject</button>
+              <button id="approve" class="button button-primary" type="button">Approve promotion</button>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <script src="/admin.js" defer></script>
+  </body>
+</html>

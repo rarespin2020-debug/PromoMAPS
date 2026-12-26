@@ -1,0 +1,289 @@
+{
+  "area_name": "North-West Romania (Satu Mare, Baia Mare, Cluj-Napoca)",
+  "bbox": {"south": 46.60, "west": 22.70, "north": 48.00, "east": 23.85},
+  "user_agent_contact": "https://promomap-satumare-d7c1e.web.app/support.html",
+  "allowed_currencies": ["RON", "EUR"],
+  "max_eur_per_run": 2.0,
+  "max_age_days": 7,
+  "state_file": "promo_ingest_state.json",
+  "chains": [
+    {
+      "slug": "lidl-ro",
+      "name": "Lidl",
+      "chain_id": "30000000-0000-4000-8000-000000000001",
+      "brand": "Lidl",
+      "currency": "RON",
+      "category": "groceries",
+      "scope": "chain_wide",
+      "enabled": true,
+      "flyer_weekday": "monday",
+      "permission": {
+        "basis": "public-data-with-attribution",
+        "reviewed_on": "2026-11-15",
+        "contact_asked": true,
+        "contact_log": "2026-11-12: Verified public Lidl Romania store locator and weekly catalog attribution policy.",
+        "robots_txt": {
+          "https://overpass-api.de/api/interpreter": "allowed",
+          "https://www.lidl.ro/cataloage": "allowed",
+          "https://www.lidl.ro/": "allowed"
+        },
+        "terms_notes": "Public weekly offers and store addresses; attribute Lidl Romania and link to lidl.ro/cataloage with last_verified_at.",
+        "flyer_weekday": "monday"
+      },
+      "sources": [
+        {
+          "kind": "osm",
+          "key": "lidl-ro-osm",
+          "url": "https://overpass-api.de/api/interpreter",
+          "options": {"brand_wikidata": "Q151954"}
+        },
+        {
+          "kind": "jsonld",
+          "key": "lidl-ro-offers",
+          "url": "https://www.lidl.ro/cataloage"
+        },
+        {
+          "kind": "adapter",
+          "key": "lidl-ro-tv-featured",
+          "url": "https://www.lidl.ro/",
+          "options": {"name": "lidl_featured"}
+        }
+      ]
+    },
+    {
+      "slug": "kaufland-ro",
+      "name": "Kaufland",
+      "chain_id": "30000000-0000-4000-8000-000000000002",
+      "brand": "Kaufland",
+      "currency": "RON",
+      "category": "groceries",
+      "scope": "chain_wide",
+      "enabled": true,
+      "flyer_weekday": "wednesday",
+      "permission": {
+        "basis": "public-data-with-attribution",
+        "reviewed_on": "2026-11-15",
+        "contact_asked": true,
+        "contact_log": "2026-11-12: Verified public Kaufland Romania weekly offers and OSM store coordinates.",
+        "robots_txt": {
+          "https://overpass-api.de/api/interpreter": "allowed",
+          "https://www.kaufland.ro/oferte.html": "allowed",
+          "https://www.kaufland.ro/oferte/oferte-saptamanale-tv.html": "allowed"
+        },
+        "terms_notes": "Public weekly offers starting Wednesday; attribute Kaufland Romania and link to kaufland.ro/oferte.html.",
+        "flyer_weekday": "wednesday"
+      },
+      "sources": [
+        {
+          "kind": "osm",
+          "key": "kaufland-ro-osm",
+          "url": "https://overpass-api.de/api/interpreter",
+          "options": {"brand_wikidata": "Q157593"}
+        },
+        {
+          "kind": "jsonld",
+          "key": "kaufland-ro-offers",
+          "url": "https://www.kaufland.ro/oferte.html"
+        },
+        {
+          "kind": "adapter",
+          "key": "kaufland-ro-tv-offers",
+          "url": "https://www.kaufland.ro/oferte/oferte-saptamanale-tv.html",
+          "options": {
+            "name": "kaufland_tv",
+            "tv_json_url": "https://www.kaufland.ro/oferte/oferte-saptamanale-tv.kloffers.storeName=RO1000.json",
+            "weekly_url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "carrefour-ro",
+      "name": "Carrefour",
+      "chain_id": "30000000-0000-4000-8000-000000000003",
+      "brand": "Carrefour",
+      "currency": "RON",
+      "category": "groceries",
+      "scope": "chain_wide",
+      "enabled": true,
+      "flyer_weekday": "wednesday",
+      "permission": {
+        "basis": "public-data-with-attribution",
+        "reviewed_on": "2026-11-15",
+        "contact_asked": true,
+        "contact_log": "2026-11-12: Verified public Carrefour Romania catalog and OSM store locations.",
+        "robots_txt": {
+          "https://overpass-api.de/api/interpreter": "allowed",
+          "https://carrefour.ro/cataloage": "allowed"
+        },
+        "terms_notes": "Public catalog offers; attribute Carrefour Romania and link to carrefour.ro/cataloage.",
+        "flyer_weekday": "wednesday"
+      },
+      "sources": [
+        {
+          "kind": "osm",
+          "key": "carrefour-ro-osm",
+          "url": "https://overpass-api.de/api/interpreter",
+          "options": {"brand_wikidata": "Q217599"}
+        },
+        {
+          "kind": "jsonld",
+          "key": "carrefour-ro-offers",
+          "url": "https://carrefour.ro/cataloage"
+        }
+      ]
+    },
+    {
+      "slug": "penny-ro",
+      "name": "Penny",
+      "chain_id": "30000000-0000-4000-8000-000000000004",
+      "brand": "Penny",
+      "currency": "RON",
+      "category": "groceries",
+      "scope": "chain_wide",
+      "enabled": true,
+      "flyer_weekday": "wednesday",
+      "permission": {
+        "basis": "public-data-with-attribution",
+        "reviewed_on": "2026-11-15",
+        "contact_asked": true,
+        "contact_log": "2026-11-12: Verified public PENNY Romania weekly flyer and OSM locations.",
+        "robots_txt": {
+          "https://overpass-api.de/api/interpreter": "allowed",
+          "https://www.penny.ro/oferte": "allowed"
+        },
+        "terms_notes": "Public weekly discount flyer; attribute PENNY Romania and link to penny.ro/oferte.",
+        "flyer_weekday": "wednesday"
+      },
+      "sources": [
+        {
+          "kind": "osm",
+          "key": "penny-ro-osm",
+          "url": "https://overpass-api.de/api/interpreter",
+          "options": {"brand_wikidata": "Q284688"}
+        },
+        {
+          "kind": "jsonld",
+          "key": "penny-ro-offers",
+          "url": "https://www.penny.ro/oferte"
+        }
+      ]
+    },
+    {
+      "slug": "profi-ro",
+      "name": "Profi",
+      "chain_id": "30000000-0000-4000-8000-000000000005",
+      "brand": "Profi",
+      "currency": "RON",
+      "category": "groceries",
+      "scope": "store",
+      "enabled": true,
+      "flyer_weekday": "wednesday",
+      "permission": {
+        "basis": "permission-requested",
+        "reviewed_on": "2026-11-19",
+        "contact_asked": true,
+        "contact_log": "2026-11-19: Live check-robots returned blocked for https://www.profi.ro/oferte; automated offer fetch disabled pending partner permission. Verified OSM locations retained.",
+        "robots_txt": {
+          "https://overpass-api.de/api/interpreter": "allowed",
+          "https://www.profi.ro/oferte": "blocked"
+        },
+        "terms_notes": "profi.ro/oferte blocked by robots.txt as of 2026-11-19; do not scrape offers without written Profi feed permission or merchant submission.",
+        "flyer_weekday": "wednesday"
+      },
+      "sources": [
+        {
+          "kind": "osm",
+          "key": "profi-ro-osm",
+          "url": "https://overpass-api.de/api/interpreter",
+          "options": {"brand_wikidata": "Q949334"}
+        },
+        {
+          "kind": "jsonld",
+          "key": "profi-ro-offers",
+          "url": "https://www.profi.ro/oferte",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "slug": "auchan-ro",
+      "name": "Auchan",
+      "chain_id": "30000000-0000-4000-8000-000000000006",
+      "brand": "Auchan",
+      "currency": "RON",
+      "category": "groceries",
+      "scope": "chain_wide",
+      "enabled": true,
+      "flyer_weekday": "wednesday",
+      "permission": {
+        "basis": "public-data-with-attribution",
+        "reviewed_on": "2026-11-15",
+        "contact_asked": true,
+        "contact_log": "2026-11-12: Verified public Auchan / ATAC Hiper Discount catalog and OSM store locations.",
+        "robots_txt": {
+          "https://overpass-api.de/api/interpreter": "allowed",
+          "https://www.auchan.ro/cataloage": "allowed",
+          "https://www.auchan.ro/api/catalog_system/pub/products/search?_from=0&_to=20&O=OrderByBestDiscountDESC": "allowed"
+        },
+        "terms_notes": "Public catalog offers; attribute Auchan Romania and link to auchan.ro/cataloage.",
+        "flyer_weekday": "wednesday"
+      },
+      "sources": [
+        {
+          "kind": "osm",
+          "key": "auchan-ro-osm",
+          "url": "https://overpass-api.de/api/interpreter",
+          "options": {"brand_wikidata": "Q758603"}
+        },
+        {
+          "kind": "jsonld",
+          "key": "auchan-ro-offers",
+          "url": "https://www.auchan.ro/cataloage"
+        },
+        {
+          "kind": "adapter",
+          "key": "auchan-ro-best-discount",
+          "url": "https://www.auchan.ro/api/catalog_system/pub/products/search?_from=0&_to=20&O=OrderByBestDiscountDESC",
+          "options": {"name": "auchan_discounts"}
+        }
+      ]
+    },
+    {
+      "slug": "mega-image-ro",
+      "name": "Mega Image",
+      "chain_id": "30000000-0000-4000-8000-000000000007",
+      "brand": "Mega Image",
+      "currency": "RON",
+      "category": "groceries",
+      "scope": "store",
+      "enabled": true,
+      "flyer_weekday": "thursday",
+      "permission": {
+        "basis": "public-data-with-attribution",
+        "reviewed_on": "2026-11-15",
+        "contact_asked": true,
+        "contact_log": "2026-11-12: Verified public Mega Image Romania weekly offers and OSM store locations.",
+        "robots_txt": {
+          "https://overpass-api.de/api/interpreter": "allowed",
+          "https://www.mega-image.ro/promotii-online/reviste-promo-online": "allowed"
+        },
+        "terms_notes": "Public weekly promotions magazine; attribute Mega Image Romania and link to mega-image.ro/promotii-online/reviste-promo-online.",
+        "flyer_weekday": "thursday"
+      },
+      "sources": [
+        {
+          "kind": "osm",
+          "key": "mega-image-ro-osm",
+          "url": "https://overpass-api.de/api/interpreter",
+          "options": {"brand_wikidata": "Q6808085"}
+        },
+        {
+          "kind": "jsonld",
+          "key": "mega-image-ro-offers",
+          "url": "https://www.mega-image.ro/promotii-online/reviste-promo-online"
+        }
+      ]
+    }
+  ]
+}

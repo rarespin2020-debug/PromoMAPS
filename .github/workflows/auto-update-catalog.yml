@@ -1,0 +1,54 @@
+name: PromoRO Auto-Update Sales Catalog
+
+on:
+  schedule:
+    # Runs daily at 06:00 UTC (08:00/09:00 Europe/Bucharest)
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Scrape, build, and 100% verify 42-city catalog
+        run: |
+          python3 scripts/auto_catalog/fetch_live_sales.py
+          python3 scripts/auto_catalog/fetch_lidl_campaigns.py
+          python3 scripts/auto_catalog/build_and_verify_catalog.py
+
+      - name: Deploy live catalog to Firebase Hosting
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+        run: |
+          npx -y firebase-tools@latest deploy --only hosting --project promomap-satumare-d7c1e --non-interactive
+
+      - name: Verify live endpoint
+        run: |
+          curl -sS https://promoro.web.app/catalog/promotions.json | python3 -c '
+          import json, sys
+          from datetime import datetime, timezone
+          today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+          d = json.load(sys.stdin)
+          promos = d.get("promotions", [])
+          cities = len({p["city"] for p in promos})
+          exp = sum(1 for p in promos if p["valid_to"] < today)
+          ver = d.get("catalog_version")
+          print(f"LIVE OK: version={ver} deals={len(promos)} cities={cities} expired={exp}")
+          assert len(promos) >= 250 and cities == 42 and exp == 0
+          '

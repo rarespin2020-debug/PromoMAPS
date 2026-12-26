@@ -1,0 +1,9 @@
+-keep class org.maplibre.** { *; }
+-dontwarn org.maplibre.**
+-keep class com.mapbox.** { *; }
+-dontwarn com.mapbox.**
+-keep class io.flutter.plugins.** { *; }
+-keep class eu.simonbinder.sqlite3_flutter_libs.** { *; }
+-dontwarn com.google.android.play.core.**
+-dontwarn javax.annotation.**
+-dontwarn org.slf4j.**

@@ -1,0 +1,674 @@
+{
+  "generated_at": "2026-12-26T11:05:23.794535+00:00",
+  "brand": "PromoMAPS",
+  "reels": [
+    {
+      "day_index": 0,
+      "day_name": "Luni",
+      "date": "2026-12-26",
+      "hooks": {
+        "A": {
+          "archetype": "pain_point",
+          "headline": "Tot mai răsfoiești 5 pliante înainte de cumpărături?",
+          "subline": "Uite 3 reduceri reale de azi din Kaufland · Lidl · Penny.",
+          "caption_words": [
+            "Tot",
+            "mai",
+            "răsfoiești",
+            "5",
+            "pliante",
+            "înainte",
+            "de",
+            "cumpărături?"
+          ]
+        },
+        "B": {
+          "archetype": "shock_number",
+          "headline": "-51% azi la supermarket. Uite unde!",
+          "subline": "Doar din 3 produse economisești 91,60 lei.",
+          "caption_words": [
+            "-51%",
+            "azi",
+            "la",
+            "supermarket.",
+            "Uite",
+            "unde!"
+          ]
+        },
+        "C": {
+          "archetype": "direct_question",
+          "headline": "De ce să plătești 6,99 lei când azi e 4,39 lei?",
+          "subline": "Verificat azi în Kaufland + încă 2 oferte tari.",
+          "caption_words": [
+            "De",
+            "ce",
+            "să",
+            "plătești",
+            "6,99",
+            "lei",
+            "când",
+            "azi",
+            "e",
+            "4,39",
+            "lei?"
+          ]
+        }
+      },
+      "story": [
+        {
+          "id": "30000000-0000-4000-8000-36e899b0d816",
+          "chain": "Kaufland",
+          "title": "Viwa Băutură necarbonată 0,6 l",
+          "promo_price": "4,39 lei",
+          "regular_price": "6,99 lei",
+          "discount_pct": 37,
+          "savings_val": 2.6,
+          "savings": "2,60 lei",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "30000000-0000-4000-8000-64d66f67f471",
+          "chain": "Lidl",
+          "title": "CHEF SELECT Tort cu ciocolată și aromă…",
+          "promo_price": "29,99 lei",
+          "regular_price": "46,99 lei",
+          "discount_pct": 36,
+          "savings_val": 17.0,
+          "savings": "17,00 lei",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "30000000-0000-4000-8000-fedc919a1f3f",
+          "chain": "Penny",
+          "title": "Persil Detergent Pudra 80 Spalari 6kg",
+          "promo_price": "69,99 lei",
+          "regular_price": "141,99 lei",
+          "discount_pct": 51,
+          "savings_val": 72.0,
+          "savings": "72,00 lei",
+          "valid_to": "2026-12-29"
+        }
+      ],
+      "offer": {
+        "headline": "Descarcă gratuit PromoMAPS",
+        "subline": "5 supermarketuri · 323+ magazine · 42 orașe · 0 reclame",
+        "url_display": "promomaps.web.app/#descarca"
+      },
+      "caption_ro": "3 reduceri verificate azi (2026-12-26) — economisești 91,60 lei doar din astea:\n• Kaufland: Viwa Băutură necarbonată 0,6 l — 4,39 lei (de la 6,99 lei, -37%)\n• Lidl: CHEF SELECT Tort cu ciocolată și aromă… — 29,99 lei (de la 46,99 lei, -36%)\n• Penny: Persil Detergent Pudra 80 Spalari 6kg — 69,99 lei (de la 141,99 lei, -51%)\n\nToate ofertele din Kaufland, Lidl, Auchan, Carrefour și Penny pe o singură hartă, gratuit și fără reclame (42 orașe, 323+ magazine).\n📲 Descarcă aplicația gratuită PromoMAPS: https://promomaps.web.app/#descarca\n\n#PromoMAPS #reduceri #oferte #supermarket #romania #cumparaturi"
+    },
+    {
+      "day_index": 1,
+      "day_name": "Marți",
+      "date": "2026-12-26",
+      "hooks": {
+        "A": {
+          "archetype": "shock_number",
+          "headline": "-69% azi la supermarket. Uite unde!",
+          "subline": "Doar din 3 produse economisești 32,75 lei.",
+          "caption_words": [
+            "-69%",
+            "azi",
+            "la",
+            "supermarket.",
+            "Uite",
+            "unde!"
+          ]
+        },
+        "B": {
+          "archetype": "direct_question",
+          "headline": "De ce să plătești 21,65 lei când azi e 10,79 lei?",
+          "subline": "Verificat azi în Carrefour + încă 2 oferte tari.",
+          "caption_words": [
+            "De",
+            "ce",
+            "să",
+            "plătești",
+            "21,65",
+            "lei",
+            "când",
+            "azi",
+            "e",
+            "10,79",
+            "lei?"
+          ]
+        },
+        "C": {
+          "archetype": "local_curiosity",
+          "headline": "3 reduceri de azi pe care 90% le ratează la raft.",
+          "subline": "Găsite automat pe hartă în 42 de orașe.",
+          "caption_words": [
+            "3",
+            "reduceri",
+            "de",
+            "azi",
+            "pe",
+            "care",
+            "90%",
+            "le",
+            "ratează",
+            "la",
+            "raft."
+          ]
+        }
+      },
+      "story": [
+        {
+          "id": "30000000-0000-4000-8000-f6d0bc4162a7",
+          "chain": "Carrefour",
+          "title": "Crema vegetala UHT Hulala 1000Ml",
+          "promo_price": "10,79 lei",
+          "regular_price": "21,65 lei",
+          "discount_pct": 50,
+          "savings_val": 10.86,
+          "savings": "10,86 lei",
+          "valid_to": "2026-12-28"
+        },
+        {
+          "id": "30000000-0000-4000-8000-720c7326b2c8",
+          "chain": "Auchan",
+          "title": "Mici vita si oaie Auchan, 500 g",
+          "promo_price": "5,90 lei",
+          "regular_price": "18,79 lei",
+          "discount_pct": 69,
+          "savings_val": 12.89,
+          "savings": "12,89 lei",
+          "valid_to": "2026-12-28"
+        },
+        {
+          "id": "30000000-0000-4000-8000-c25efa5e5def",
+          "chain": "Kaufland",
+          "title": "2 XL Vin alb demidulce 1,5 l",
+          "promo_price": "16,99 lei",
+          "regular_price": "25,99 lei",
+          "discount_pct": 35,
+          "savings_val": 9.0,
+          "savings": "9,00 lei",
+          "valid_to": "2026-12-27"
+        }
+      ],
+      "offer": {
+        "headline": "Descarcă gratuit PromoMAPS",
+        "subline": "5 supermarketuri · 323+ magazine · 42 orașe · 0 reclame",
+        "url_display": "promomaps.web.app/#descarca"
+      },
+      "caption_ro": "3 reduceri verificate azi (2026-12-26) — economisești 32,75 lei doar din astea:\n• Carrefour: Crema vegetala UHT Hulala 1000Ml — 10,79 lei (de la 21,65 lei, -50%)\n• Auchan: Mici vita si oaie Auchan, 500 g — 5,90 lei (de la 18,79 lei, -69%)\n• Kaufland: 2 XL Vin alb demidulce 1,5 l — 16,99 lei (de la 25,99 lei, -35%)\n\nToate ofertele din Kaufland, Lidl, Auchan, Carrefour și Penny pe o singură hartă, gratuit și fără reclame (42 orașe, 323+ magazine).\n📲 Descarcă aplicația gratuită PromoMAPS: https://promomaps.web.app/#descarca\n\n#PromoMAPS #reduceri #oferte #supermarket #romania #cumparaturi"
+    },
+    {
+      "day_index": 2,
+      "day_name": "Miercuri",
+      "date": "2026-12-26",
+      "hooks": {
+        "A": {
+          "archetype": "direct_question",
+          "headline": "De ce să plătești 6,99 lei când azi e 4,89 lei?",
+          "subline": "Verificat azi în Lidl + încă 2 oferte tari.",
+          "caption_words": [
+            "De",
+            "ce",
+            "să",
+            "plătești",
+            "6,99",
+            "lei",
+            "când",
+            "azi",
+            "e",
+            "4,89",
+            "lei?"
+          ]
+        },
+        "B": {
+          "archetype": "local_curiosity",
+          "headline": "3 reduceri de azi pe care 90% le ratează la raft.",
+          "subline": "Găsite automat pe hartă în 42 de orașe.",
+          "caption_words": [
+            "3",
+            "reduceri",
+            "de",
+            "azi",
+            "pe",
+            "care",
+            "90%",
+            "le",
+            "ratează",
+            "la",
+            "raft."
+          ]
+        },
+        "C": {
+          "archetype": "myth_bust",
+          "headline": "Același coș, cu 135,49 lei mai ieftin azi.",
+          "subline": "Fără pliante, fără reclame, direct pe telefon.",
+          "caption_words": [
+            "Același",
+            "coș,",
+            "cu",
+            "135,49",
+            "lei",
+            "mai",
+            "ieftin",
+            "azi."
+          ]
+        }
+      },
+      "story": [
+        {
+          "id": "30000000-0000-4000-8000-b0c2033b0c05",
+          "chain": "Lidl",
+          "title": "SNACK DAY Saleuri",
+          "promo_price": "4,89 lei",
+          "regular_price": "6,99 lei",
+          "discount_pct": 30,
+          "savings_val": 2.1,
+          "savings": "2,10 lei",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "30000000-0000-4000-8000-6932e58e9cf6",
+          "chain": "Penny",
+          "title": "Rosii Cherry Mini Roma Plum",
+          "promo_price": "4,99 lei",
+          "regular_price": "8,99 lei",
+          "discount_pct": 44,
+          "savings_val": 4.0,
+          "savings": "4,00 lei",
+          "valid_to": "2026-12-29"
+        },
+        {
+          "id": "30000000-0000-4000-8000-30cbd7fb2c55",
+          "chain": "Carrefour",
+          "title": "Coniac Martell VSOP, 40%, 0.7l + 2 pahare",
+          "promo_price": "199,90 lei",
+          "regular_price": "329,29 lei",
+          "discount_pct": 39,
+          "savings_val": 129.39,
+          "savings": "129,39 lei",
+          "valid_to": "2026-12-28"
+        }
+      ],
+      "offer": {
+        "headline": "Descarcă gratuit PromoMAPS",
+        "subline": "5 supermarketuri · 323+ magazine · 42 orașe · 0 reclame",
+        "url_display": "promomaps.web.app/#descarca"
+      },
+      "caption_ro": "3 reduceri verificate azi (2026-12-26) — economisești 135,49 lei doar din astea:\n• Lidl: SNACK DAY Saleuri — 4,89 lei (de la 6,99 lei, -30%)\n• Penny: Rosii Cherry Mini Roma Plum — 4,99 lei (de la 8,99 lei, -44%)\n• Carrefour: Coniac Martell VSOP, 40%, 0.7l + 2 pahare — 199,90 lei (de la 329,29 lei, -39%)\n\nToate ofertele din Kaufland, Lidl, Auchan, Carrefour și Penny pe o singură hartă, gratuit și fără reclame (42 orașe, 323+ magazine).\n📲 Descarcă aplicația gratuită PromoMAPS: https://promomaps.web.app/#descarca\n\n#PromoMAPS #reduceri #oferte #supermarket #romania #cumparaturi"
+    },
+    {
+      "day_index": 3,
+      "day_name": "Joi",
+      "date": "2026-12-26",
+      "hooks": {
+        "A": {
+          "archetype": "local_curiosity",
+          "headline": "3 reduceri de azi pe care 90% le ratează la raft.",
+          "subline": "Găsite automat pe hartă în 42 de orașe.",
+          "caption_words": [
+            "3",
+            "reduceri",
+            "de",
+            "azi",
+            "pe",
+            "care",
+            "90%",
+            "le",
+            "ratează",
+            "la",
+            "raft."
+          ]
+        },
+        "B": {
+          "archetype": "myth_bust",
+          "headline": "Același coș, cu 17,99 lei mai ieftin azi.",
+          "subline": "Fără pliante, fără reclame, direct pe telefon.",
+          "caption_words": [
+            "Același",
+            "coș,",
+            "cu",
+            "17,99",
+            "lei",
+            "mai",
+            "ieftin",
+            "azi."
+          ]
+        },
+        "C": {
+          "archetype": "pain_point",
+          "headline": "Tot mai răsfoiești 5 pliante înainte de cumpărături?",
+          "subline": "Uite 3 reduceri reale de azi din Auchan · Kaufland · Lidl.",
+          "caption_words": [
+            "Tot",
+            "mai",
+            "răsfoiești",
+            "5",
+            "pliante",
+            "înainte",
+            "de",
+            "cumpărături?"
+          ]
+        }
+      },
+      "story": [
+        {
+          "id": "30000000-0000-4000-8000-69831be8af87",
+          "chain": "Auchan",
+          "title": "Picior de porc Auchan, +/- 1 kg",
+          "promo_price": "3,50 lei",
+          "regular_price": "11,19 lei",
+          "discount_pct": 69,
+          "savings_val": 7.69,
+          "savings": "7,69 lei",
+          "valid_to": "2026-12-28"
+        },
+        {
+          "id": "30000000-0000-4000-8000-70fb6c2c8d33",
+          "chain": "Kaufland",
+          "title": "Chillberry zmeură în ciocolată albă 150 g",
+          "promo_price": "19,99 lei",
+          "regular_price": "29,49 lei",
+          "discount_pct": 32,
+          "savings_val": 9.5,
+          "savings": "9,50 lei",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "30000000-0000-4000-8000-27ffe7e6cbfa",
+          "chain": "Lidl",
+          "title": "Ceafă de porc cu os, feliată",
+          "promo_price": "2,19 lei",
+          "regular_price": "2,99 lei",
+          "discount_pct": 27,
+          "savings_val": 0.8,
+          "savings": "0,80 lei",
+          "valid_to": "2026-12-31"
+        }
+      ],
+      "offer": {
+        "headline": "Descarcă gratuit PromoMAPS",
+        "subline": "5 supermarketuri · 323+ magazine · 42 orașe · 0 reclame",
+        "url_display": "promomaps.web.app/#descarca"
+      },
+      "caption_ro": "3 reduceri verificate azi (2026-12-26) — economisești 17,99 lei doar din astea:\n• Auchan: Picior de porc Auchan, +/- 1 kg — 3,50 lei (de la 11,19 lei, -69%)\n• Kaufland: Chillberry zmeură în ciocolată albă 150 g — 19,99 lei (de la 29,49 lei, -32%)\n• Lidl: Ceafă de porc cu os, feliată — 2,19 lei (de la 2,99 lei, -27%)\n\nToate ofertele din Kaufland, Lidl, Auchan, Carrefour și Penny pe o singură hartă, gratuit și fără reclame (42 orașe, 323+ magazine).\n📲 Descarcă aplicația gratuită PromoMAPS: https://promomaps.web.app/#descarca\n\n#PromoMAPS #reduceri #oferte #supermarket #romania #cumparaturi"
+    },
+    {
+      "day_index": 4,
+      "day_name": "Vineri",
+      "date": "2026-12-26",
+      "hooks": {
+        "A": {
+          "archetype": "myth_bust",
+          "headline": "Același coș, cu 137,30 lei mai ieftin azi.",
+          "subline": "Fără pliante, fără reclame, direct pe telefon.",
+          "caption_words": [
+            "Același",
+            "coș,",
+            "cu",
+            "137,30",
+            "lei",
+            "mai",
+            "ieftin",
+            "azi."
+          ]
+        },
+        "B": {
+          "archetype": "pain_point",
+          "headline": "Tot mai răsfoiești 5 pliante înainte de cumpărături?",
+          "subline": "Uite 3 reduceri reale de azi din Penny · Carrefour · Auchan.",
+          "caption_words": [
+            "Tot",
+            "mai",
+            "răsfoiești",
+            "5",
+            "pliante",
+            "înainte",
+            "de",
+            "cumpărături?"
+          ]
+        },
+        "C": {
+          "archetype": "shock_number",
+          "headline": "-69% azi la supermarket. Uite unde!",
+          "subline": "Doar din 3 produse economisești 137,30 lei.",
+          "caption_words": [
+            "-69%",
+            "azi",
+            "la",
+            "supermarket.",
+            "Uite",
+            "unde!"
+          ]
+        }
+      },
+      "story": [
+        {
+          "id": "30000000-0000-4000-8000-05de9b33aabc",
+          "chain": "Penny",
+          "title": "Persil Detergent Power Caps Universal",
+          "promo_price": "39,99 lei",
+          "regular_price": "69,99 lei",
+          "discount_pct": 43,
+          "savings_val": 30.0,
+          "savings": "30,00 lei",
+          "valid_to": "2026-12-29"
+        },
+        {
+          "id": "30000000-0000-4000-8000-ebd43c1f72ce",
+          "chain": "Carrefour",
+          "title": "Whisky The Glenlivet Founder's Reserve…",
+          "promo_price": "159,99 lei",
+          "regular_price": "262,90 lei",
+          "discount_pct": 39,
+          "savings_val": 102.91,
+          "savings": "102,91 lei",
+          "valid_to": "2026-12-28"
+        },
+        {
+          "id": "30000000-0000-4000-8000-23febe1025d0",
+          "chain": "Auchan",
+          "title": "Biscuiti cu jeleu cu aroma de portocale…",
+          "promo_price": "2,00 lei",
+          "regular_price": "6,39 lei",
+          "discount_pct": 69,
+          "savings_val": 4.39,
+          "savings": "4,39 lei",
+          "valid_to": "2026-12-28"
+        }
+      ],
+      "offer": {
+        "headline": "Descarcă gratuit PromoMAPS",
+        "subline": "5 supermarketuri · 323+ magazine · 42 orașe · 0 reclame",
+        "url_display": "promomaps.web.app/#descarca"
+      },
+      "caption_ro": "3 reduceri verificate azi (2026-12-26) — economisești 137,30 lei doar din astea:\n• Penny: Persil Detergent Power Caps Universal — 39,99 lei (de la 69,99 lei, -43%)\n• Carrefour: Whisky The Glenlivet Founder's Reserve… — 159,99 lei (de la 262,90 lei, -39%)\n• Auchan: Biscuiti cu jeleu cu aroma de portocale… — 2,00 lei (de la 6,39 lei, -69%)\n\nToate ofertele din Kaufland, Lidl, Auchan, Carrefour și Penny pe o singură hartă, gratuit și fără reclame (42 orașe, 323+ magazine).\n📲 Descarcă aplicația gratuită PromoMAPS: https://promomaps.web.app/#descarca\n\n#PromoMAPS #reduceri #oferte #supermarket #romania #cumparaturi"
+    },
+    {
+      "day_index": 5,
+      "day_name": "Sâmbătă",
+      "date": "2026-12-26",
+      "hooks": {
+        "A": {
+          "archetype": "pain_point",
+          "headline": "Tot mai răsfoiești 5 pliante înainte de cumpărături?",
+          "subline": "Uite 3 reduceri reale de azi din Kaufland · Lidl · Penny.",
+          "caption_words": [
+            "Tot",
+            "mai",
+            "răsfoiești",
+            "5",
+            "pliante",
+            "înainte",
+            "de",
+            "cumpărături?"
+          ]
+        },
+        "B": {
+          "archetype": "shock_number",
+          "headline": "-43% azi la supermarket. Uite unde!",
+          "subline": "Doar din 3 produse economisești 131,00 lei.",
+          "caption_words": [
+            "-43%",
+            "azi",
+            "la",
+            "supermarket.",
+            "Uite",
+            "unde!"
+          ]
+        },
+        "C": {
+          "archetype": "direct_question",
+          "headline": "De ce să plătești 359,00 lei când azi e 249,00 lei?",
+          "subline": "Verificat azi în Kaufland + încă 2 oferte tari.",
+          "caption_words": [
+            "De",
+            "ce",
+            "să",
+            "plătești",
+            "359,00",
+            "lei",
+            "când",
+            "azi",
+            "e",
+            "249,00",
+            "lei?"
+          ]
+        }
+      },
+      "story": [
+        {
+          "id": "30000000-0000-4000-8000-154f4c760633",
+          "chain": "Kaufland",
+          "title": "Veuve Clicquot Șampanie 0,75 l",
+          "promo_price": "249,00 lei",
+          "regular_price": "359,00 lei",
+          "discount_pct": 31,
+          "savings_val": 110.0,
+          "savings": "110,00 lei",
+          "valid_to": "2026-12-27"
+        },
+        {
+          "id": "30000000-0000-4000-8000-5260279d7a64",
+          "chain": "Lidl",
+          "title": "Căpșuni",
+          "promo_price": "9,99 lei",
+          "regular_price": "12,99 lei",
+          "discount_pct": 23,
+          "savings_val": 3.0,
+          "savings": "3,00 lei",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "id": "30000000-0000-4000-8000-ba55b7b16b11",
+          "chain": "Penny",
+          "title": "Stella Artois Bere Blonda5%alc 6x330ml +…",
+          "promo_price": "23,89 lei",
+          "regular_price": "41,89 lei",
+          "discount_pct": 43,
+          "savings_val": 18.0,
+          "savings": "18,00 lei",
+          "valid_to": "2026-12-29"
+        }
+      ],
+      "offer": {
+        "headline": "Descarcă gratuit PromoMAPS",
+        "subline": "5 supermarketuri · 323+ magazine · 42 orașe · 0 reclame",
+        "url_display": "promomaps.web.app/#descarca"
+      },
+      "caption_ro": "3 reduceri verificate azi (2026-12-26) — economisești 131,00 lei doar din astea:\n• Kaufland: Veuve Clicquot Șampanie 0,75 l — 249,00 lei (de la 359,00 lei, -31%)\n• Lidl: Căpșuni — 9,99 lei (de la 12,99 lei, -23%)\n• Penny: Stella Artois Bere Blonda5%alc 6x330ml +… — 23,89 lei (de la 41,89 lei, -43%)\n\nToate ofertele din Kaufland, Lidl, Auchan, Carrefour și Penny pe o singură hartă, gratuit și fără reclame (42 orașe, 323+ magazine).\n📲 Descarcă aplicația gratuită PromoMAPS: https://promomaps.web.app/#descarca\n\n#PromoMAPS #reduceri #oferte #supermarket #romania #cumparaturi"
+    },
+    {
+      "day_index": 6,
+      "day_name": "Duminică",
+      "date": "2026-12-26",
+      "hooks": {
+        "A": {
+          "archetype": "shock_number",
+          "headline": "-67% azi la supermarket. Uite unde!",
+          "subline": "Doar din 3 produse economisești 172,19 lei.",
+          "caption_words": [
+            "-67%",
+            "azi",
+            "la",
+            "supermarket.",
+            "Uite",
+            "unde!"
+          ]
+        },
+        "B": {
+          "archetype": "direct_question",
+          "headline": "De ce să plătești 116,69 lei când azi e 74,99 lei?",
+          "subline": "Verificat azi în Carrefour + încă 2 oferte tari.",
+          "caption_words": [
+            "De",
+            "ce",
+            "să",
+            "plătești",
+            "116,69",
+            "lei",
+            "când",
+            "azi",
+            "e",
+            "74,99",
+            "lei?"
+          ]
+        },
+        "C": {
+          "archetype": "local_curiosity",
+          "headline": "3 reduceri de azi pe care 90% le ratează la raft.",
+          "subline": "Găsite automat pe hartă în 42 de orașe.",
+          "caption_words": [
+            "3",
+            "reduceri",
+            "de",
+            "azi",
+            "pe",
+            "care",
+            "90%",
+            "le",
+            "ratează",
+            "la",
+            "raft."
+          ]
+        }
+      },
+      "story": [
+        {
+          "id": "30000000-0000-4000-8000-a2ea376dfc5e",
+          "chain": "Carrefour",
+          "title": "Melitta Originals Espresso Boabe 1Kg",
+          "promo_price": "74,99 lei",
+          "regular_price": "116,69 lei",
+          "discount_pct": 36,
+          "savings_val": 41.7,
+          "savings": "41,70 lei",
+          "valid_to": "2026-12-28"
+        },
+        {
+          "id": "30000000-0000-4000-8000-8df64c2ba15c",
+          "chain": "Auchan",
+          "title": "Carnati de porc subtiri Auchan, +/- 500 g",
+          "promo_price": "10,00 lei",
+          "regular_price": "30,49 lei",
+          "discount_pct": 67,
+          "savings_val": 20.49,
+          "savings": "20,49 lei",
+          "valid_to": "2026-12-28"
+        },
+        {
+          "id": "30000000-0000-4000-8000-4e3f457507c2",
+          "chain": "Kaufland",
+          "title": "Veuve Clicquot Șampanie",
+          "promo_price": "249,00 lei",
+          "regular_price": "359,00 lei",
+          "discount_pct": 31,
+          "savings_val": 110.0,
+          "savings": "110,00 lei",
+          "valid_to": "2026-12-27"
+        }
+      ],
+      "offer": {
+        "headline": "Descarcă gratuit PromoMAPS",
+        "subline": "5 supermarketuri · 323+ magazine · 42 orașe · 0 reclame",
+        "url_display": "promomaps.web.app/#descarca"
+      },
+      "caption_ro": "3 reduceri verificate azi (2026-12-26) — economisești 172,19 lei doar din astea:\n• Carrefour: Melitta Originals Espresso Boabe 1Kg — 74,99 lei (de la 116,69 lei, -36%)\n• Auchan: Carnati de porc subtiri Auchan, +/- 500 g — 10,00 lei (de la 30,49 lei, -67%)\n• Kaufland: Veuve Clicquot Șampanie — 249,00 lei (de la 359,00 lei, -31%)\n\nToate ofertele din Kaufland, Lidl, Auchan, Carrefour și Penny pe o singură hartă, gratuit și fără reclame (42 orașe, 323+ magazine).\n📲 Descarcă aplicația gratuită PromoMAPS: https://promomaps.web.app/#descarca\n\n#PromoMAPS #reduceri #oferte #supermarket #romania #cumparaturi"
+    }
+  ]
+}

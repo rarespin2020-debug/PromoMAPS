@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ro.promomap.app",
+      "sha256_cert_fingerprints": [
+        "9F:13:F0:7F:B2:46:FE:AC:16:84:71:5D:14:B9:FA:5D:CC:35:96:49:3E:CF:49:C3:03:50:CB:CC:C9:AB:AD:82"
+      ]
+    }
+  }
+]

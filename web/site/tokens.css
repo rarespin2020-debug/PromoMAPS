@@ -1,0 +1,121 @@
+:root {
+  color-scheme: light;
+  --hue-brand: 215;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.1rem, 4vw + 0.5rem, 3.6rem); --text-display: clamp(2.2rem, 4.4vw + 0.6rem, 4.25rem);
+  --text-section: clamp(1.75rem, 2.4vw + 0.8rem, 2.75rem); --text-title: clamp(1.15rem, 0.7vw + 0.85rem, 1.45rem); --text-lead: clamp(1.0625rem, 0.35vw + 0.95rem, 1.2rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: #B42318; --color-success: #146C43;
+  --container: 1280px; --gutter: 32px; --gap-columns: 24px; --section-gap-s: 72px; --section-gap: 96px; --section-gap-l: 128px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 500; --z-modal: 600; --z-toast: 700; --z-tooltip: 800;
+
+  /* DESIGN.md — Neutral 10-Step Slate Scale + Ocean Blue + Strict Warm Coral */
+  --color-paper: #F9FCFF;
+  --color-paper-2: #F3F9FD;
+  --color-paper-3: #EAF6FE;
+  --color-surface: #FFFFFF;
+  --color-ink: #111E27;
+  --color-ink-2: #425B6D;
+  --color-muted: #5B7487;
+  --color-rule: #D8EAF5;
+  --color-rule-soft: #EAF6FE;
+
+  --color-accent: #0E71AD;
+  --color-accent-deep: #0A5B8D;
+  --color-accent-soft: #E5F4FC;
+  --color-accent-ink: #FFFFFF;
+  --color-focus: #0E71AD;
+
+  /* Warm Coral — strictly budgeted for discounts & <24h urgency */
+  --color-deal: #B8390E;
+  --color-deal-soft: #FFF1EC;
+  --color-deal-border: #FFD5C6;
+
+  --color-ok: #146C43;
+  --color-ok-soft: #E8F7EF;
+  --color-warn: #8A4B08;
+  --color-warn-soft: #FEF6E7;
+  --color-scrim: rgba(12, 24, 32, 0.58);
+
+  --p-mon: #EAF6FE; --p-tue: #EEF8FD; --p-wed: #F3F9FD; --p-thu: #E5F4FC;
+  --p-fri: #ECF6FD; --p-sat: #F1F8FE; --p-sun: #EBF5FC;
+  --light: #FFFFFF; --glint: rgba(255, 255, 255, 0.85);
+
+  --font-display: "Bricolage Grotesque", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-outlier: "DM Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --radius-card: 16px; --radius-input: 10px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-card: 0 1px 2px rgba(17, 30, 39, 0.05), 0 14px 32px -18px rgba(14, 113, 173, 0.16);
+  --shadow-lift: 0 2px 4px rgba(17, 30, 39, 0.08), 0 16px 32px -16px rgba(14, 113, 173, 0.22);
+  --shadow-btn: 0 1px 2px rgba(17, 30, 39, 0.06);
+  --shadow-btn-primary: 0 2px 4px rgba(14, 113, 173, 0.22), 0 8px 18px -10px rgba(14, 113, 173, 0.5);
+  --tracking-display: -0.03em; --display-weight: 800;
+  --banner-height: 68px;
+  --hero-map-image: url("/assets/hero-romania-grid-light.svg?v=2");
+  --paper-grain: none;
+
+  /* Compatibility aliases for sub-pages & inline scripts */
+  --bg: var(--color-paper);
+  --bg-subtle: var(--color-paper-2);
+  --surface: var(--color-surface);
+  --ink: var(--color-ink);
+  --ink-secondary: var(--color-ink-2);
+  --ink-muted: var(--color-muted);
+  --accent: var(--color-accent);
+  --accent-hover: var(--color-accent-deep);
+  --accent-soft: var(--color-accent-soft);
+  --ok: var(--color-ok);
+  --ok-soft: var(--color-ok-soft);
+  --warn: var(--color-warn);
+  --warn-soft: var(--color-warn-soft);
+  --border: var(--color-rule);
+  --border-soft: var(--color-rule-soft);
+  --radius-md: var(--radius-input);
+  --radius-lg: var(--radius-card);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-paper: #0C1820;
+  --color-paper-2: #111E27;
+  --color-paper-3: #182935;
+  --color-surface: #14232E;
+  --color-ink: #F2F8FC;
+  --color-ink-2: #B7D9EC;
+  --color-muted: #8AA8BC;
+  --color-rule: #243A49;
+  --color-rule-soft: #1C2F3C;
+
+  --color-accent: #55B8EC;
+  --color-accent-deep: #3EA4DC;
+  --color-accent-soft: #163345;
+  --color-accent-ink: #0B1923;
+  --color-focus: #8BD1F5;
+
+  --color-deal: #FF9E7D;
+  --color-deal-soft: #3A1305;
+  --color-deal-border: #662710;
+
+  --color-ok: #75E0A7;
+  --color-ok-soft: #0F2F21;
+  --color-warn: #FEC84B;
+  --color-warn-soft: #33250A;
+  --color-scrim: rgba(4, 10, 15, 0.76);
+
+  --p-mon: #162B38; --p-tue: #182D3B; --p-wed: #152835; --p-thu: #163042;
+  --p-fri: #172B39; --p-sat: #192E3C; --p-sun: #152936;
+  --light: #1E3240; --glint: rgba(242, 248, 252, 0.1);
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35), 0 18px 36px -22px rgba(0, 0, 0, 0.65);
+  --shadow-lift: 0 2px 4px rgba(0, 0, 0, 0.45), 0 16px 32px -16px rgba(0, 0, 0, 0.7);
+  --shadow-btn: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-btn-primary: 0 2px 6px rgba(85, 184, 236, 0.25);
+  --hero-map-image: url("/assets/hero-romania-grid.svg?v=3");
+}
+
+html[data-text-size="normal"] { font-size: 15px; }
+html[data-text-size="large"] { font-size: 16px; }
+html[data-text-size="xlarge"] { font-size: 18px; }

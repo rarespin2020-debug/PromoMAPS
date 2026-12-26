@@ -1,0 +1,36 @@
+project_id = "local-promotions"
+
+[api]
+enabled = true
+port = 56321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+major_version = 15
+port = 56322
+shadow_port = 56320
+
+[studio]
+port = 56323
+
+[local_smtp]
+port = 56324
+smtp_port = 56325
+pop3_port = 56326
+
+[analytics]
+port = 56327
+
+[db.migrations]
+enabled = true
+
+[auth]
+enable_anonymous_sign_ins = true
+
+[functions.dispatch-push]
+verify_jwt = false
+
+[functions.import-merchant-offers]
+verify_jwt = true
